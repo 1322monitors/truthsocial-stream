@@ -1,6 +1,8 @@
 # truthsocial-stream
 
-Real-time Truth Social monitor in Python: prints new posts, retruths and quotes (including a quote of a quote) from the accounts you track, as they arrive over a WebSocket, with no Truth Social login. Since August 1, 2026 there is an official Truth Social API: Trump Media's Truth API, a licensed institutional feed covering 10 high-profile accounts, with no public sign-up (Fortune reported on August 12, 2026 that licensees pay $60,000 to $100,000 per month). It does not cover arbitrary accounts. This example uses 1322's independent Truth Social feed for any public account you add: regular lanes typically operate in a 150-250ms range, and the dedicated @realDonaldTrump and @WhiteHouse priority lanes around a 50ms average. 1322 is not affiliated with Trump Media and neither sells nor resells the Truth API. Maintained by the 1322 team.
+Real-time Truth Social monitor in Python: prints new posts, retruths and quotes (including a quote of a quote) from any public Truth Social account you track, as they arrive over a WebSocket, with no Truth Social login. The dedicated @realDonaldTrump and @WhiteHouse priority lanes run around 50ms on average from the moment a post goes public on Truth Social, and regular lanes run 150-250ms. Truth Social's own post timestamp can run ahead of the moment a post goes public, so 1322 clocks Truth from public availability.
+
+No Truth API contract is needed: Trump Media's interim CEO said Truth API contracts generally run $60,000-$100,000 a month (CBS News), while 1322 tracks any public Truth Social account from $300 a month. Trump Media's Truth API, live to institutions since August 1, 2026, is a licensed feed limited to certain top Truth Social accounts (10, according to a Trump Media spokesperson), with no public sign-up. 1322 is not affiliated with Trump Media and neither sells nor resells the Truth API. Maintained by the 1322 team.
 
 Posts from political accounts move prediction markets fast, so delivery speed
 matters here.
@@ -107,8 +109,9 @@ headline within seconds is a much stronger signal than one alone.
 
 1322 covers eight sources: X (Twitter), Truth Social, Instagram, YouTube,
 TikTok, Binance Square, FOMO and News. Each source has its own WebSocket feed
-and key, managed in one dashboard, and signed webhooks deliver every source in
-one event schema: https://1322.io/docs/webhooks
+and key, managed in one dashboard. Signed webhooks carry every source in one
+event schema; Telegram and signed webhooks depend on account configuration and
+enabled features: https://1322.io/docs/webhooks
 
 ## Related
 
