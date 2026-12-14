@@ -118,3 +118,6 @@ enabled features: https://1322.io/docs/webhooks
 - [1322-python](https://github.com/1322monitors/1322-python) - async Python client for the 1322 API
 - [prediction-market-router](https://github.com/1322monitors/prediction-market-router) - keyword match + webhook router
 - [social-monitor-examples](https://github.com/1322monitors/social-monitor-examples) - small consumers for more sources
+- [1322 Public Sandbox](https://1322.io/sandbox) - keyless 60s-delayed SSE and JSON stream including Truth Social (`curl -N "https://1322.io/api/v1/sandbox/stream?platform=truth"`)
+- [Live Trump Truth Social Post Counter](https://1322.io/track/trump-truth-social) - free 60s-delayed daily, 24h and weekly ET round counter
+- [1322 Coding Agent Setup & MCP](https://1322.io/agents) - public read-only MCP server (`https://1322.io/mcp`, `io.1322/docs`)
