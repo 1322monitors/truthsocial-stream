@@ -3,9 +3,9 @@
 Prints new posts, retruths and quotes from the Truth Social accounts on your
 1322 tracked list. See README for setup.
 
-  WS_URL   the complete URL from the Copy URL button on the API access page
-           of your dashboard: wss://truth.1322.io/{ws_path}?key={ws_key}
-  or TRUTH_WS_PATH and TRUTH_WS_KEY, the two values from the same page.
+  WS_URL   the complete URL from Copy URL on the Workspace page of your
+           dashboard: wss://truth.1322.io/{ws_path}?key={ws_key}
+  or TRUTH_WS_PATH and TRUTH_WS_KEY, the two values from that URL.
 """
 import asyncio
 import json

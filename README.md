@@ -17,10 +17,10 @@ matters here.
 1. Truth Social plans start at $300/month for 5 accounts (Lite); the WebSocket
    is a +$150/month add-on: https://1322.io/pricing. A one-day evaluation is
    available on request, reviewed by the team, no card: https://1322.io/trial
-2. Open the API access page in your dashboard. Its Copy URL button gives the
-   complete WebSocket URL, `wss://truth.1322.io/{ws_path}?key={ws_key}`. The
-   `ws_path` and WS key are also listed there. The API key on the same page is
-   for REST calls only.
+2. Copy URL on the Workspace page of your dashboard gives the complete
+   WebSocket URL, `wss://truth.1322.io/{ws_path}?key={ws_key}`. The WebSocket
+   uses its own key, `ws_key`; the API key (on the API access page) is for
+   REST calls only.
 3. Add the accounts you want to follow. The stream carries posts from the
    accounts on your tracked list:
 
